@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mapas Mentais - Dispersões e Soluções</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f5f5f5;
+      margin: 0;
+      padding: 0;
+    }
+    header {
+      background: #4CAF50;
+      color: white;
+      text-align: center;
+      padding: 1rem;
+    }
+    .map-container {
+      display: flex;
+      justify-content: space-around;
+      margin: 2rem;
+      flex-wrap: wrap;
+    }
+    .mindmap {
+      background: white;
+      border-radius: 15px;
+      padding: 2rem;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+      text-align: center;
+      transition: transform 0.3s;
+    }
+    .mindmap:hover {
+      transform: scale(1.05);
+    }
+    .node.central {
+      background: #4CAF50;
+      color: white;
+      border-radius: 50%;
+      width: 120px;
+      height: 120px;
+      line-height: 120px;
+      margin: 0 auto;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+    .node.central:hover {
+      background: #45a049;
+    }
+    section {
+      margin: 2rem;
+      padding: 2rem;
+      background: white;
+      border-radius: 15px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+    h2 {
+      color: #4CAF50;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Mapas Mentais - Dispersões e Soluções</h1>
+    <p>Clique em um círculo central para assistir ao vídeo explicativo</p>
+  </header>
+
+  <div class="map-container">
+    <div class="mindmap">
+      <div class="node central" onclick="window.location.href='https://www.youtube.com/watch?v=ncxsqi9IY3g'">Dispersões Grosseiras</div>
+    </div>
+
+    <div class="mindmap">
+      <div class="node central" onclick="window.location.href='https://www.youtube.com/watch?v=ZRkLPNm_T_8'">Colóides</div>
+    </div>
+
+    <div class="mindmap">
+      <div class="node central" onclick="window.location.href='https://www.youtube.com/watch?v=Uth0uBaxamU'">Soluções Verdadeiras</div>
+    </div>
+  </div>
+
+  <section id="exp-dispersoes">
+    <h2>Explicações – Dispersões Grosseiras</h2>
+    <p><strong>Definição:</strong> São sistemas heterogêneos formados quando partículas grandes de um material ficam espalhadas em outro. As partículas têm diâmetro superior a 1000 nm (1 µm), o que as torna visíveis a olho nu ou facilmente observáveis em microscópio simples.</p>
+    <p><strong>Características principais:</strong></p>
+    <ul>
+      <li><strong>Não são estáveis:</strong> com o tempo, as partículas tendem a se depositar no fundo (sedimentação) ou flutuar (decantação).</li>
+      <li><strong>Fácil separação:</strong> podem ser separadas por métodos físicos simples, como filtração, decantação ou centrifugação.</li>
+      <li><strong>Aspecto visível:</strong> apresentam aspecto heterogêneo, ou seja, conseguimos distinguir as fases a olho nu.</li>
+    </ul>
+    <p><strong>Exemplos comuns:</strong></p>
+    <ul>
+      <li>Água com areia.</li>
+      <li>Suco de laranja natural com polpa.</li>
+      <li>Água barrenta (lama).</li>
+      <li>Óleo e água (quando não há emulsificante).</li>
+    </ul>
+    <p><strong>Importância prática:</strong> Apesar de instáveis, as dispersões grosseiras aparecem em muitos contextos do dia a dia e industriais. Por exemplo:</p>
+    <ul>
+      <li><strong>Na construção civil:</strong> misturas de cimento, areia e água.</li>
+      <li><strong>Na alimentação:</strong> sopas, caldos ou sucos naturais.</li>
+      <li><strong>Na natureza:</strong> rios com sedimentos, poeira no ar.</li>
+    </ul>
+  </section>
+
+  <section id="exp-coloides">
+    <h2>Explicações – Colóides</h2>
+    <p><strong>Definição:</strong> São dispersões heterogêneas em que as partículas têm diâmetro entre 1 nm e 1000 nm. Por serem muito pequenas, não se depositam facilmente, permanecendo suspensas por muito tempo.</p>
+    <p><strong>Características principais:</strong></p>
+    <ul>
+      <li><strong>Efeito Tyndall:</strong> a luz atravessa a dispersão e é espalhada pelas partículas, permitindo visualização do feixe de luz.</li>
+      <li><strong>Estabilidade intermediária:</strong> as partículas não se depositam rapidamente como nas dispersões grosseiras, mas ainda podem se agrupar com o tempo.</li>
+      <li><strong>Heterogêneo a microscópio:</strong> embora à vista pareça uniforme, sob microscópio é possível observar as partículas dispersas.</li>
+    </ul>
+    <p><strong>Exemplos comuns:</strong></p>
+    <ul>
+      <li>Leite (gotículas de gordura em água).</li>
+      <li>Maionese (óleo em água estabilizado por emulsificante).</li>
+      <li>Névoa e fumaça (gotículas ou partículas sólidas no ar).</li>
+      <li>Gelatina (proteínas dispersas na água).</li>
+    </ul>
+    <p><strong>Importância prática:</strong></p>
+    <ul>
+      <li><strong>Na indústria alimentícia:</strong> emulsões, cremes e molhos.</li>
+      <li><strong>Na medicina:</strong> vacinas e soros.</li>
+      <li><strong>Na cosmética:</strong> cremes e loções.</li>
+      <li><strong>Na química:</strong> preparação de suspensões coloidais para experimentos.</li>
+    </ul>
+  </section>
+
+  <section id="exp-solucoes">
+    <h2>Explicações – Soluções Verdadeiras</h2>
+    <p><strong>Definição:</strong> São dispersões homogêneas em que o soluto se dissolve completamente no solvente. As partículas têm diâmetro menor que 1 nm, sendo indistinguíveis a olho nu e até mesmo em microscópio comum.</p>
+    <p><strong>Características principais:</strong></p>
+    <ul>
+      <li><strong>Homogeneidade:</strong> a solução tem aparência uniforme em toda a extensão.</li>
+      <li><strong>Estabilidade:</strong> as partículas não se sedimentam com o tempo.</li>
+      <li><strong>Transparência:</strong> normalmente são transparentes, embora possam ter cor dependendo do soluto.</li>
+      <li><strong>Não apresentam efeito Tyndall:</strong> a luz passa sem ser dispersa, ao contrário de colóides.</li>
+    </ul>
+    <p><strong>Exemplos comuns:</strong></p>
+    <ul>
+      <li>Água com sal (NaCl).</li>
+      <li>Água com açúcar.</li>
+      <li>Soluções de ácidos ou bases diluídas, como HCl em água.</li>
+    </ul>
+    <p><strong>Importância prática:</strong></p>
+    <ul>
+      <li><strong>Na química e indústria:</strong> preparação de reagentes e solventes uniformes.</li>
+      <li><strong>Na vida cotidiana:</strong> bebidas, soluções de limpeza, medicamentos líquidos.</li>
+      <li><strong>Na biologia:</strong> soluções fisiológicas, como soro e glicosado.</li>
+    </ul>
+  </section>
+
+  <script>
+    function scrollToSection(sectionId) {
+      document.getElementById(sectionId).scrollIntoView({
+        behavior: "smooth"
+      });
+    }
+  </script>
+</body>
+</html>
